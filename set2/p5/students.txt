@@ -1,0 +1,5 @@
+001,Marida Cruz,IV-BSIT-C,92.0
+002,Tiffanie Elina,IV-BSIT-C,90.0
+003,Reiji Reyes,IV-BSIT-C,89.0
+004,Angelyn Avalos,IV-BSIT-C,95.0
+005,Lyle Dylandy,IV-BSIT-C,88.0
