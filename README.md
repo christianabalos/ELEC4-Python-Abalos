@@ -59,3 +59,45 @@ Run:
 [Division Errors](set1/p4/screenshots/p4_division_errors.png) |
 [Missing File](set1/p4/screenshots/p4_missing_file.png) |
 [Invalid Menu](set1/p4/screenshots/p4_invalid_menu.png)
+
+## Set 2 Activities
+
+### P5 - Student Information File System
+Manages student records using file input and output with exception handling.
+
+Run:
+`python set2/p5/p5_file_system.py`
+
+[View P5 Folder](set2/p5)
+
+![P5 Results](set2/p5/screenshots/p5_saved_records.png)
+
+### P6 - Recursion Toolkit
+Demonstrates recursive functions for factorial, Fibonacci, sum of numbers, and searching.
+
+Run:
+`python set2/p6/p6_recursion.py`
+
+[View P6 Folder](set2/p6)
+
+![P6 Results](set2/p6/screenshots/p6_factorial.png)
+
+### P7 - Student Management System with Classes
+Demonstrates classes, objects, private attributes, and methods with grade validation.
+
+Run:
+`python set2/p7/p7_classes.py`
+
+[View P7 Folder](set2/p7)
+
+![P7 Results](set2/p7/screenshots/p7_results.png)
+
+### P8 - Inheritance and Polymorphism
+Demonstrates inheritance, method overriding, super(), and polymorphism.
+
+Run:
+`python set2/p8/p8_inheritance.py`
+
+[View P8 Folder](set2/p8)
+
+![P8 Results](set2/p8/screenshots/p8_results.png)
